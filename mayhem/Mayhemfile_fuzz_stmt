@@ -1,0 +1,9 @@
+project: savantenvs/trilogy
+target: fuzz_stmt
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_stmt/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_stmt
+    libfuzzer: true
+    timeout: 5

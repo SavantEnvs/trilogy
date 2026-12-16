@@ -1,0 +1,6 @@
+# Overrides upstream's root .dockerignore (which drops .git) for the mayhem/Dockerfile build: the
+# commit image must carry the full git history.
+.env*
+*.o
+*.a
+/mayhem/build/

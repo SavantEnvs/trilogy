@@ -1,0 +1,9 @@
+project: savantenvs/trilogy
+target: fuzz_column_row
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_column_row/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_column_row
+    libfuzzer: true
+    timeout: 5

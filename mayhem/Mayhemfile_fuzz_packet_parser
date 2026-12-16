@@ -1,0 +1,9 @@
+project: savantenvs/trilogy
+target: fuzz_packet_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_packet_parser/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_packet_parser
+    libfuzzer: true
+    timeout: 5
